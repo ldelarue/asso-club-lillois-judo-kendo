@@ -18,6 +18,7 @@ enseignantsAssistants:
   - Cyrian Pitteloud
 facebookLink: https://www.facebook.com/p/kendo-lille-100064588397941/
 ---
+
 ## En quelques mots
 
 Le Kendo est l’escrime japonaise (pratiquée anciennement par les Samouraï) où les combattants sont revêtus d’une armure de protection et armés d’un shinaï (sabre en bambou). En parallèle, des exercices au boken (sabre en bois) et au iaïto (réplique en métal du sabre réel) sont étudiés sous le nom de Koryu (pratiques anciennes).
@@ -59,3 +60,7 @@ Pour débuter en Kendo un survêtement ou un kimono de judo peuvent être suffis
 d’acheter tout le matériel neuf auprès d’un professionnel qui fait parti du club.
 
 Nous pouvons également prêter le shinai (sabre en bambou) mais nous invitons les nouveaux pratiquants à en acquérir un très rapidement auprès des membres du club ou sur le net car ceci est personnel mais surtout il doit être entretenu par chacun pour des raisons de sécurité. Pour mémoire, le Kendo est un art martial de semi-contact.
+
+## Règlement et documents officiels
+
+Le [règlement sportif du CNKDR 2024-2028, révision du 26 octobre 2026](/uploads/articles/reglement-sportif-kendo-2024-2028/reglement-sportif-cnkdr-2024-2028-revision-2026-10-26.pdf) et l'[annexe C-I des catégories d'âges 2026-2027](/uploads/articles/reglement-sportif-kendo-2024-2028/annexe-c-i-categories-ages-competition-2026-2027.pdf) sont consultables en PDF. Une présentation de ces documents est disponible dans [l'article dédié](/articles/2026/11/30/reglement-sportif-kendo-revision-2026).
